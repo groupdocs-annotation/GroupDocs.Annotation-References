@@ -12,15 +12,18 @@ lead: "Add, edit, and remove annotations — comments, highlights, shapes, and s
 
 platforms:
   - name: ".NET"
+    version: "26.6.0"
+    versionUrl: "https://www.nuget.org/packages/groupdocs.annotation/26.6.0"
     key: net
     ref: "/net/"
     install: "dotnet add package GroupDocs.Annotation"
   - name: "Java"
+    version: "25.6"
+    versionUrl: "https://releases.groupdocs.com/java/repo/com/groupdocs/groupdocs-annotation/25.6/"
     key: java
     ref: "/java/"
     install: "com.groupdocs:groupdocs-annotation"
   - name: "Python via .NET"
-    version: "26.6.0"
     key: python
     ref: "/python-net/"
     install: "pip install groupdocs-annotation-net"
