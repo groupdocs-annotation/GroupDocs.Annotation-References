@@ -1,0 +1,48 @@
+---
+title: "AnnotatorException.AnnotatorException"
+second_title: "Referencia de API de GroupDocs.Annotation for .NET"
+description: "AnnotatorException constructor. Inicializa una nueva instancia de la clase AnnotatorException"
+type: docs
+weight: 10
+url: /es/net/groupdocs.annotation.exceptions/annotatorexception/annotatorexception/
+---
+## AnnotatorException(string) {#constructor}
+
+Inicializa una nueva instancia de la clase [`AnnotatorException`](../).
+
+```csharp
+public AnnotatorException(string message)
+```
+
+| Parámetro | Tipo | Descripción |
+| --- | --- | --- |
+| mensaje | String | El mensaje que describe el error. |
+
+### Ver también
+
+* class [AnnotatorException](../)
+* namespace [GroupDocs.Annotation.Exceptions](../../annotatorexception/)
+* assembly [GroupDocs.Annotation](../../../)
+
+---
+
+## AnnotatorException(string, Exception) {#constructor_1}
+
+Inicializa una nueva instancia de la clase [`AnnotatorException`](../).
+
+```csharp
+public AnnotatorException(string message, Exception innerException)
+```
+
+| Parámetro | Tipo | Descripción |
+| --- | --- | --- |
+| mensaje | String | El mensaje de error que explica la razón de la excepción. |
+| innerException | Excepción | La excepción que es la causa de la excepción actual, o una referencia nula (Nothing en Visual Basic) si no se especifica una inner exception. |
+
+### Ver también
+
+* class [AnnotatorException](../)
+* namespace [GroupDocs.Annotation.Exceptions](../../annotatorexception/)
+* assembly [GroupDocs.Annotation](../../../)
+
+
