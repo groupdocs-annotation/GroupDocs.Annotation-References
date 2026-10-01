@@ -1,0 +1,70 @@
+---
+title: "क्लास ImageAnnotation"
+second_title: "GroupDocs.Annotation .NET के लिए API रेफ़रेंस"
+description: "GroupDocs.Annotation.Models.AnnotationModels.ImageAnnotation क्लास। इमेज एनोटेशन गुणों का प्रतिनिधित्व करता है"
+type: docs
+weight: 260
+url: /hi/net/groupdocs.annotation.models.annotationmodels/imageannotation/
+---
+## ImageAnnotation class
+
+छवि एनोटेशन गुणों का प्रतिनिधित्व करता है
+
+```csharp
+public class ImageAnnotation : AnnotationBase, IAngle, IBox, IEquatable<ImageAnnotation>, IOpacity
+```
+
+## कंस्ट्रक्टर्स
+
+| नाम | विवरण |
+| --- | --- |
+| [ImageAnnotation](imageannotation/)() | `ImageAnnotation` क्लास का नया इंस्टेंस इनिशियलाइज़ करता है। |
+
+## गुण
+
+| नाम | विवरण |
+| --- | --- |
+| [Angle](../../groupdocs.annotation.models.annotationmodels/imageannotation/angle/) { get; set; } | इमेज एनोटेशन का रोटेशन एंगल प्राप्त करता है या सेट करता है |
+| [Box](../../groupdocs.annotation.models.annotationmodels/imageannotation/box/) { get; set; } | इमेज एनोटेशन की स्थिति प्राप्त करता है या सेट करता है |
+| [CreatedOn](../../groupdocs.annotation.models.annotationmodels/annotationbase/createdon/) { get; set; } | एनोटेशन निर्माण तिथि को प्राप्त करता है या सेट करता है |
+| [Id](../../groupdocs.annotation.models.annotationmodels/annotationbase/id/) { get; set; } | एनोटेशन का यूनिक आइडेंटिफायर प्राप्त करता है या सेट करता है। यह फ़ील्ड ऑटो-इन्क्रिमेंटेड है। |
+| [ImageData](../../groupdocs.annotation.models.annotationmodels/imageannotation/imagedata/) { get; set; } | इमेज एनोटेशन डेटा प्राप्त करता है या सेट करता है |
+| [ImageExtension](../../groupdocs.annotation.models.annotationmodels/imageannotation/imageextension/) { get; } | इमेज एक्सटेंशन (png, jpg, svg आदि) प्राप्त करता है |
+| [ImagePath](../../groupdocs.annotation.models.annotationmodels/imageannotation/imagepath/) { get; set; } | इमेज एनोटेशन पाथ प्राप्त करता है या सेट करता है |
+| [Message](../../groupdocs.annotation.models.annotationmodels/annotationbase/message/) { get; set; } | एनोटेशन संदेश को प्राप्त करता है या सेट करता है |
+| [Opacity](../../groupdocs.annotation.models.annotationmodels/imageannotation/opacity/) { get; set; } | इमेज एनोटेशन की अपारदर्शिता प्राप्त करता है या सेट करता है |
+| [PageNumber](../../groupdocs.annotation.models.annotationmodels/annotationbase/pagenumber/) { get; set; } | पृष्ठ संख्या जहाँ एनोटेशन स्थित होना चाहिए |
+| [Replies](../../groupdocs.annotation.models.annotationmodels/annotationbase/replies/) { get; set; } | एनोटेशन से जुड़ी प्रतिक्रियाओं (टिप्पणियों) की सूची |
+| [StateBeforeAnnotation](../../groupdocs.annotation.models.annotationmodels/annotationbase/statebeforeannotation/) { get; set; } | पाठ की पूर्व स्थिति को संग्रहीत करता है। एनोटेट करने से पहले की स्थिति |
+| [Type](../../groupdocs.annotation.models.annotationmodels/annotationbase/type/) { get; set; } | एनोटेशन प्रकार को प्राप्त करता है या सेट करता है |
+| [User](../../groupdocs.annotation.models.annotationmodels/annotationbase/user/) { get; set; } | एनोटेशन लेखक को प्राप्त करता है या सेट करता है |
+| [ZIndex](../../groupdocs.annotation.models.annotationmodels/imageannotation/zindex/) { get; set; } | इमेज एनोटेशन का z-index प्राप्त करता है या सेट करता है। डिफ़ॉल्ट मान 0 है |
+
+## मेथड्स
+
+| नाम | विवरण |
+| --- | --- |
+| override [Clone](../../groupdocs.annotation.models.annotationmodels/imageannotation/clone/)() | एक ही मानों के साथ नया इंस्टेंस लौटाता है |
+| [Equals](../../groupdocs.annotation.models.annotationmodels/annotationbase/equals/)(AnnotationBase) | IEquatable Equals मेथड का उपयोग करके बेस एनोटेशन्स की तुलना करता है |
+| [Equals](../../groupdocs.annotation.models.annotationmodels/imageannotation/equals/#equals_1)(ImageAnnotation) | IEquatable Equals मेथड का उपयोग करके इमेज एनोटेशन की तुलना करता है |
+| override [Equals](../../groupdocs.annotation.models.annotationmodels/imageannotation/equals/#equals_2)(object) | मानक ऑब्जेक्ट Equals मेथड का उपयोग करके इमेज एनोटेशन की तुलना करता है |
+| override [GetHashCode](../../groupdocs.annotation.models.annotationmodels/imageannotation/gethashcode/)() | Image Annotation का HashCode लौटाता है |
+| [GetImage](../../groupdocs.annotation.models.annotationmodels/imageannotation/getimage/)() | छवि ऑब्जेक्ट प्राप्त करता है |
+
+## टिप्पणियाँ
+
+**Learn more**
+
+* More about annotation types and annotating PDF and Microsoft Word documents, Excel spreadsheets and PowerPoint Presentations: [How to annotate documents using GroupDocs.Annotation for .NET](https://docs.groupdocs.com/display/annotationnet/Add+annotation+to+the+document)
+* More about adding image annotations to documents of various types: [How to add image annotations in C#](https://docs.groupdocs.com/display/annotationnet/Add+image+annotation)
+
+### संबंधित देखें
+
+* class [AnnotationBase](../annotationbase/)
+* interface [IAngle](../../groupdocs.annotation.models.annotationmodels.interfaces.properties/iangle/)
+* interface [IBox](../../groupdocs.annotation.models.annotationmodels.interfaces.properties/ibox/)
+* interface [IOpacity](../../groupdocs.annotation.models.annotationmodels.interfaces.properties/iopacity/)
+* namespace [GroupDocs.Annotation.Models.AnnotationModels](../../groupdocs.annotation.models.annotationmodels/)
+* assembly [GroupDocs.Annotation](../../)
+
+

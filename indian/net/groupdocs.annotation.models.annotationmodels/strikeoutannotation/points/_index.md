@@ -1,0 +1,24 @@
+---
+title: "StrikeoutAnnotation.Points"
+second_title: "GroupDocs.Annotation .NET के लिए API रेफ़रेंस"
+description: "StrikeoutAnnotation प्रॉपर्टी। टेक्स्ट वाले आयतों का वर्णन करने वाले पॉइंट्स के संग्रह को प्राप्त या सेट करता है"
+type: docs
+weight: 50
+url: /hi/net/groupdocs.annotation.models.annotationmodels/strikeoutannotation/points/
+---
+## StrikeoutAnnotation.Points property
+
+टेक्स्ट वाले आयतों का वर्णन करने वाले पॉइंट्स के संग्रह को प्राप्त करता है या सेट करता है
+
+```csharp
+public List<Point> Points { get; set; }
+```
+
+### संबंधित देखें
+
+* struct [Point](../../../groupdocs.annotation.models/point/)
+* class [StrikeoutAnnotation](../)
+* namespace [GroupDocs.Annotation.Models.AnnotationModels](../../strikeoutannotation/)
+* assembly [GroupDocs.Annotation](../../../)
+
+

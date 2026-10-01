@@ -1,0 +1,23 @@
+---
+title: "ImageAnnotation.Clone"
+second_title: "GroupDocs.Annotation .NET के लिए API रेफ़रेंस"
+description: "ImageAnnotation मेथड। समान मानों के साथ नया इंस्टेंस लौटाता है"
+type: docs
+weight: 90
+url: /hi/net/groupdocs.annotation.models.annotationmodels/imageannotation/clone/
+---
+## ImageAnnotation.Clone method
+
+एक ही मानों के साथ नया इंस्टेंस लौटाता है
+
+```csharp
+public override object Clone()
+```
+
+### संबंधित देखें
+
+* class [ImageAnnotation](../)
+* namespace [GroupDocs.Annotation.Models.AnnotationModels](../../imageannotation/)
+* assembly [GroupDocs.Annotation](../../../)
+
+
