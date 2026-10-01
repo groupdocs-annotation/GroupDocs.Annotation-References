@@ -1,0 +1,26 @@
+---
+title: "델리게이트 CreatePageStream"
+second_title: "GroupDocs.Annotation for .NET API 레퍼런스"
+description: "출력 페이지 미리보기 스트림을 생성하는 메서드를 정의하는 델리게이트"
+type: docs
+weight: 1000
+url: /ko/net/groupdocs.annotation.options/createpagestream/
+---
+## CreatePageStream delegate
+
+출력 페이지 미리보기 스트림을 생성하는 메서드를 정의하는 대리자입니다.
+
+```csharp
+public delegate Stream CreatePageStream(int pageNumber);
+```
+
+| 매개변수 | 형식 | 설명 |
+| --- | --- | --- |
+| pageNumber | Int32 | 페이지 번호입니다. |
+
+### 또 보기
+
+* namespace [GroupDocs.Annotation.Options](../../groupdocs.annotation.options/)
+* assembly [GroupDocs.Annotation](../../)
+
+
