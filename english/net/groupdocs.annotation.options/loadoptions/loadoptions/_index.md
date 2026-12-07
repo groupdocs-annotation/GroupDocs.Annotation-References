@@ -1,15 +1,15 @@
 ---
 title: LoadOptions
 second_title: GroupDocs.Annotation for .NET API Reference
-description: The default constructor.
+description: Initializes a new instance of the LoadOptionsgroupdocs.annotation.options/loadoptions class.
 type: docs
 weight: 10
 url: /net/groupdocs.annotation.options/loadoptions/loadoptions/
 ---
 
-## LoadOptions constructor
+## LoadOptions() {#constructor}
 
-The default constructor.
+Initializes a new instance of the [`LoadOptions`](../../loadoptions) class.
 
 ```csharp
 public LoadOptions()
@@ -17,6 +17,27 @@ public LoadOptions()
 
 ### See Also
 
+* class [LoadOptions](../../loadoptions)
+* namespace [GroupDocs.Annotation.Options](../../../groupdocs.annotation.options)
+* assembly [GroupDocs.Annotation](../../../)
+
+---
+
+## LoadOptions(FileType) {#constructor_1}
+
+Initializes a new instance of the [`LoadOptions`](../../loadoptions) class with the type of the document to open.
+
+```csharp
+public LoadOptions(FileType fileType)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fileType | FileType | The type of the document, see [`FileType`](../filetype). |
+
+### See Also
+
+* class [FileType](../../../groupdocs.annotation/filetype)
 * class [LoadOptions](../../loadoptions)
 * namespace [GroupDocs.Annotation.Options](../../../groupdocs.annotation.options)
 * assembly [GroupDocs.Annotation](../../../)

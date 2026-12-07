@@ -3,7 +3,7 @@ title: SkipExternalResources
 second_title: GroupDocs.Annotation for .NET API Reference
 description: Skip external resources remote images style sheets linked files referenced by the document so that opening previewing or saving a document makes no network or fileshare request. Default is true.
 type: docs
-weight: 50
+weight: 60
 url: /net/groupdocs.annotation.options/loadoptions/skipexternalresources/
 ---
 

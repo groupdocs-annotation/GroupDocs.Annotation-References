@@ -3,7 +3,7 @@ title: WhitelistedResources
 second_title: GroupDocs.Annotation for .NET API Reference
 description: Resources that are loaded even when SkipExternalResourcesgroupdocs.annotation.options/loadoptions/skipexternalresources is true. An entry is either a host name matches that host and its subdomains for example example.com or an absolute URI prefix for example https//cdn.example.com/images/.
 type: docs
-weight: 70
+weight: 80
 url: /net/groupdocs.annotation.options/loadoptions/whitelistedresources/
 ---
 

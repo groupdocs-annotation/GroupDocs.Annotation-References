@@ -3,7 +3,7 @@ title: FontDirectories
 second_title: GroupDocs.Annotation for .NET API Reference
 description: List of font directories to load custom fonts from
 type: docs
-weight: 30
+weight: 40
 url: /net/groupdocs.annotation.options/loadoptions/fontdirectories/
 ---
 

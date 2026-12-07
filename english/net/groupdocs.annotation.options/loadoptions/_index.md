@@ -19,13 +19,15 @@ public class LoadOptions
 
 | Name | Description |
 | --- | --- |
-| [LoadOptions](loadoptions)() | The default constructor. |
+| [LoadOptions](loadoptions#constructor)() | Initializes a new instance of the [`LoadOptions`](../loadoptions) class. |
+| [LoadOptions](loadoptions#constructor_1)(FileType) | Initializes a new instance of the [`LoadOptions`](../loadoptions) class with the type of the document to open. |
 
 ## Properties
 
 | Name | Description |
 | --- | --- |
 | [ExternalResourceHandler](../../groupdocs.annotation.options/loadoptions/externalresourcehandler) { get; set; } | Called for every external resource before it is loaded; can allow, skip or substitute it. |
+| [FileType](../../groupdocs.annotation.options/loadoptions/filetype) { get; set; } | The type of the document to open. When set, the document is opened as this type and file type detection is skipped. Default is [`Unknown`](../../groupdocs.annotation/filetype/unknown): the type is detected from the file extension and the document content. |
 | [FontDirectories](../../groupdocs.annotation.options/loadoptions/fontdirectories) { get; set; } | List of font directories to load custom fonts from |
 | [Password](../../groupdocs.annotation.options/loadoptions/password) { get; set; } | Document password |
 | [SkipExternalResources](../../groupdocs.annotation.options/loadoptions/skipexternalresources) { get; set; } | Skip external resources (remote images, style sheets, linked files) referenced by the document, so that opening, previewing or saving a document makes no network or file-share request. Default is true. |

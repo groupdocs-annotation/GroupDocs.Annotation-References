@@ -3,7 +3,7 @@ title: Version
 second_title: GroupDocs.Annotation for .NET API Reference
 description: Sets what version of document will be load. Default State  last
 type: docs
-weight: 60
+weight: 70
 url: /net/groupdocs.annotation.options/loadoptions/version/
 ---
 
