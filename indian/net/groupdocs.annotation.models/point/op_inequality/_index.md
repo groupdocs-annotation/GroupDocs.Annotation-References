@@ -1,0 +1,32 @@
+---
+title: "Point.op_Inequality"
+second_title: "GroupDocs.Annotation .NET के लिए API रेफ़रेंस"
+description: "Point मेथड। दो पॉइंट ऑब्जेक्ट्स की तुलना करता है। परिणाम दर्शाता है कि दो पॉइंट ऑब्जेक्ट्स के Point.X और Point.Y प्रॉपर्टी मान समान नहीं हैं"
+type: docs
+weight: 70
+url: /hi/net/groupdocs.annotation.models/point/op_inequality/
+---
+## Point Inequality operator
+
+दो Point वस्तुओं की तुलना करता है। परिणाम यह निर्दिष्ट करता है कि दो Point वस्तुओं के Point.X और Point.Y गुणों के मान असमान हैं या नहीं।
+
+```csharp
+public static bool operator !=(Point left, Point right)
+```
+
+| पैरामीटर | टाइप | विवरण |
+| --- | --- | --- |
+| बायाँ | Point | तुलना करने के लिए एक Point। |
+| दायाँ | Point | तुलना करने के लिए एक Point। |
+
+### वापसी मान
+
+यदि बाएँ और दाएँ के Point.X और Point.Y मान समान नहीं हैं तो true; अन्यथा false।
+
+### संबंधित देखें
+
+* struct [Point](../)
+* namespace [GroupDocs.Annotation.Models](../../point/)
+* assembly [GroupDocs.Annotation](../../../)
+
+

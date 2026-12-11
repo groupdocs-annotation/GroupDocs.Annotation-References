@@ -1,0 +1,23 @@
+---
+title: "AreaAnnotation.Opacity"
+second_title: "GroupDocs.Annotation .NET के लिए API रेफ़रेंस"
+description: "AreaAnnotation प्रॉपर्टी। एरिया एनोटेशन की अपारदर्शिता को प्राप्त करता है या सेट करता है"
+type: docs
+weight: 40
+url: /hi/net/groupdocs.annotation.models.annotationmodels/areaannotation/opacity/
+---
+## AreaAnnotation.Opacity property
+
+एरिया एनोटेशन की अपारदर्शिता प्राप्त करता है या सेट करता है
+
+```csharp
+public double? Opacity { get; set; }
+```
+
+### संबंधित देखें
+
+* class [AreaAnnotation](../)
+* namespace [GroupDocs.Annotation.Models.AnnotationModels](../../areaannotation/)
+* assembly [GroupDocs.Annotation](../../../)
+
+

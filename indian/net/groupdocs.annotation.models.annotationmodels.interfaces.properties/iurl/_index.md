@@ -1,0 +1,28 @@
+---
+title: "इंटरफ़ेस IUrl"
+second_title: "GroupDocs.Annotation .NET के लिए API रेफ़रेंस"
+description: "GroupDocs.Annotation.Models.AnnotationModels.Interfaces.Properties.IUrl इंटरफ़ेस। लिंक URL का वर्णन करने वाला इंटरफ़ेस"
+type: docs
+weight: 630
+url: /hi/net/groupdocs.annotation.models.annotationmodels.interfaces.properties/iurl/
+---
+## IUrl interface
+
+लिंक URL का वर्णन करने वाला इंटरफ़ेस
+
+```csharp
+public interface IUrl
+```
+
+## गुण
+
+| नाम | विवरण |
+| --- | --- |
+| [Url](../../groupdocs.annotation.models.annotationmodels.interfaces.properties/iurl/url/) { get; set; } | एनोटेशन लिंक URL को प्राप्त करता है या सेट करता है |
+
+### संबंधित देखें
+
+* namespace [GroupDocs.Annotation.Models.AnnotationModels.Interfaces.Properties](../../groupdocs.annotation.models.annotationmodels.interfaces.properties/)
+* assembly [GroupDocs.Annotation](../../)
+
+

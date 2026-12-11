@@ -1,0 +1,65 @@
+---
+title: "क्लास HighlightAnnotation"
+second_title: "GroupDocs.Annotation .NET के लिए API रेफ़रेंस"
+description: "GroupDocs.Annotation.Models.AnnotationModels.HighlightAnnotation क्लास। हाईलाइट एनोटेशन गुणों का प्रतिनिधित्व करता है"
+type: docs
+weight: 250
+url: /hi/net/groupdocs.annotation.models.annotationmodels/highlightannotation/
+---
+## HighlightAnnotation class
+
+हाइलाइट एनोटेशन गुण दर्शाता है।
+
+```csharp
+public class HighlightAnnotation : AnnotationBase, IEquatable<HighlightAnnotation>, 
+    IHighlightAnnotation
+```
+
+## कंस्ट्रक्टर्स
+
+| नाम | विवरण |
+| --- | --- |
+| [HighlightAnnotation](highlightannotation/)() | `HighlightAnnotation` क्लास का नया इंस्टेंस इनिशियलाइज़ करता है। |
+
+## गुण
+
+| नाम | विवरण |
+| --- | --- |
+| [BackgroundColor](../../groupdocs.annotation.models.annotationmodels/highlightannotation/backgroundcolor/) { get; set; } | हाइलाइट एनोटेशन की बैकग्राउंड रंग प्राप्त करता है या सेट करता है |
+| [CreatedOn](../../groupdocs.annotation.models.annotationmodels/annotationbase/createdon/) { get; set; } | एनोटेशन निर्माण तिथि को प्राप्त करता है या सेट करता है |
+| [FontColor](../../groupdocs.annotation.models.annotationmodels/highlightannotation/fontcolor/) { get; set; } | हाइलाइट एनोटेशन के टेक्स्ट फ़ॉन्ट रंग को प्राप्त करता है या सेट करता है |
+| [Id](../../groupdocs.annotation.models.annotationmodels/annotationbase/id/) { get; set; } | एनोटेशन का यूनिक आइडेंटिफायर प्राप्त करता है या सेट करता है। यह फ़ील्ड ऑटो-इन्क्रिमेंटेड है। |
+| [Message](../../groupdocs.annotation.models.annotationmodels/annotationbase/message/) { get; set; } | एनोटेशन संदेश को प्राप्त करता है या सेट करता है |
+| [Opacity](../../groupdocs.annotation.models.annotationmodels/highlightannotation/opacity/) { get; set; } | हाइलाइट एनोटेशन की अपारदर्शिता प्राप्त करता है या सेट करता है |
+| [PageNumber](../../groupdocs.annotation.models.annotationmodels/annotationbase/pagenumber/) { get; set; } | पृष्ठ संख्या जहाँ एनोटेशन स्थित होना चाहिए |
+| [Points](../../groupdocs.annotation.models.annotationmodels/highlightannotation/points/) { get; set; } | टेक्स्ट वाले आयतों का वर्णन करने वाले पॉइंट्स के संग्रह को प्राप्त करता है या सेट करता है |
+| [Replies](../../groupdocs.annotation.models.annotationmodels/annotationbase/replies/) { get; set; } | एनोटेशन से जुड़ी प्रतिक्रियाओं (टिप्पणियों) की सूची |
+| [StateBeforeAnnotation](../../groupdocs.annotation.models.annotationmodels/annotationbase/statebeforeannotation/) { get; set; } | पाठ की पूर्व स्थिति को संग्रहीत करता है। एनोटेट करने से पहले की स्थिति |
+| [Type](../../groupdocs.annotation.models.annotationmodels/annotationbase/type/) { get; set; } | एनोटेशन प्रकार को प्राप्त करता है या सेट करता है |
+| [User](../../groupdocs.annotation.models.annotationmodels/annotationbase/user/) { get; set; } | एनोटेशन लेखक को प्राप्त करता है या सेट करता है |
+
+## मेथड्स
+
+| नाम | विवरण |
+| --- | --- |
+| override [Clone](../../groupdocs.annotation.models.annotationmodels/highlightannotation/clone/)() | एक ही मानों के साथ नया इंस्टेंस लौटाता है |
+| [Equals](../../groupdocs.annotation.models.annotationmodels/annotationbase/equals/)(AnnotationBase) | IEquatable Equals मेथड का उपयोग करके बेस एनोटेशन्स की तुलना करता है |
+| [Equals](../../groupdocs.annotation.models.annotationmodels/highlightannotation/equals/#equals_1)(HighlightAnnotation) | IEquatable Equals मेथड का उपयोग करके हाइलाइट एनोटेशन की तुलना करता है |
+| override [Equals](../../groupdocs.annotation.models.annotationmodels/highlightannotation/equals/#equals_2)(object) | मानक ऑब्जेक्ट Equals मेथड का उपयोग करके हाइलाइट एनोटेशन की तुलना करता है |
+| override [GetHashCode](../../groupdocs.annotation.models.annotationmodels/highlightannotation/gethashcode/)() | हाइलाइट एनोटेशन का HashCode लौटाता है |
+
+## टिप्पणियाँ
+
+**Learn more**
+
+* More about annotation types and annotating PDF and Microsoft Word documents, Excel spreadsheets and PowerPoint Presentations: [How to annotate documents using GroupDocs.Annotation for .NET](https://docs.groupdocs.com/display/annotationnet/Add+annotation+to+the+document)
+* More about adding highlight annotations to documents of various types: [How to add highlight annotations in C#](https://docs.groupdocs.com/display/annotationnet/Add+highlight+annotation)
+
+### संबंधित देखें
+
+* class [AnnotationBase](../annotationbase/)
+* interface [IHighlightAnnotation](../../groupdocs.annotation.models.annotationmodels.interfaces.annotations/ihighlightannotation/)
+* namespace [GroupDocs.Annotation.Models.AnnotationModels](../../groupdocs.annotation.models.annotationmodels/)
+* assembly [GroupDocs.Annotation](../../)
+
+
